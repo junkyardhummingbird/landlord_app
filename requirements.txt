@@ -1,0 +1,10 @@
+flask
+flask_sqlalchemy
+flask_migrate
+mysqlclient
+python-dotenv
+flask-apscheduler
+pytest
+pytest-cov
+africastalking
+
